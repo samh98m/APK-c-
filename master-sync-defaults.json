@@ -1,0 +1,7 @@
+{
+  "masterBaseUrl": "http://192.168.1.100:5050",
+  "masterIp": "192.168.1.100",
+  "masterPort": "5050",
+  "databaseName": "cheese_db",
+  "autoSyncOnLan": true
+}
